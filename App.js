@@ -5,6 +5,6 @@
 
 module.exports = [
     {
-        rules: {}
+        rules: { hy}
     }
 ];
