@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="webapplication-project.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
